@@ -1,5 +1,7 @@
 # Domoticz Authentication Bypass Leading to Remote Code Execution
 
+**Public disclosure:** [VulDB VDB-462999](https://vuldb.com/vuln/462999) · [CVE-2026-157061](https://www.cve.org/CVERecord?id=CVE-2026-157061). The published record covers Domoticz through 2026.3 and recommends upgrading to 2026.4.
+
 [简体中文](README.zh-CN.md) · [Translated HTTP PoC](POC.md) · [Translated reproduction script](repro.py)
 
 Public targets in this version are represented by `.invalid` hostnames. The request and response details remain as recorded in the source report.
